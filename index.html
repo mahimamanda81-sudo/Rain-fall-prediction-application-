@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rainfall Prediction</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="card"><h1>Rainfall Prediction</h1><p>Enter weather parameters to estimate rain likelihood.</p>
+<form id="form">
+<label>Temperature (°C)<input name="temperature" type="number" step="any" required></label>
+<label>Humidity (%)<input name="humidity" type="number" step="any" required></label>
+<label>Pressure (hPa)<input name="pressure" type="number" step="any" required></label>
+<label>Wind speed (km/h)<input name="wind_speed" type="number" step="any" required></label>
+<button>Predict rainfall</button></form><p id="output" role="status"></p></main>
+<script src="/static/script.js"></script></body></html>
